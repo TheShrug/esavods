@@ -6,7 +6,7 @@
 # serve HTTP, so nginx and postgresql-client (for the entrypoints'
 # pg_isready wait) live here, not in either leaf stage.
 ########################################################################
-FROM php:8.3-fpm-alpine AS base
+FROM php:8.3-fpm-alpine3.24 AS base
 
 # postgresql16-client is PINNED to the server's major version, not the floating
 # `postgresql-client`. pg_restore reconstructs the dump's SQL preamble using the
